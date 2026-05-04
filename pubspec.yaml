@@ -1,0 +1,27 @@
+name: apex_core
+description: ApexCore MVP for Spark-safe Firebase asset discovery.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+  flutter: '>=3.16.6'
+
+dependencies:
+  cloud_firestore: ^6.3.0
+  cupertino_icons: ^1.0.8
+  firebase_analytics: ^12.3.0
+  firebase_auth: ^6.4.0
+  firebase_core: ^4.7.0
+  flutter:
+    sdk: flutter
+  google_sign_in: ^6.2.1
+  video_player: ^2.9.1
+
+dev_dependencies:
+  flutter_lints: ^3.0.2
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
